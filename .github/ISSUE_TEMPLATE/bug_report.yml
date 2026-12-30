@@ -1,0 +1,67 @@
+name: Bug report
+description: Something crashes, does not build or does the wrong thing
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Security problem? Please report it privately in the **Security** tab of this repository instead.
+        Remove passwords, logins and other private data from logs and pictures.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens?
+      description: And what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen?
+      description: With the program and its version, if it is about one.
+      placeholder: |
+        1. Start ...
+        2. Type ...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Commit of this repository
+      description: "`git rev-parse --short HEAD` in its folder shows it."
+    validations:
+      required: true
+  - type: input
+    id: sdos
+    attributes:
+      label: Commit of SDOS
+      description: The same command in the folder of SDOS.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - x86_64
+        - i686
+        - arm32
+        - All, or not about a platform
+    validations:
+      required: true
+  - type: dropdown
+    id: machine
+    attributes:
+      label: Where does it run?
+      options:
+        - QEMU
+        - Another virtual machine
+        - A real computer
+        - It does not build
+        - Not about running it
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error messages, pictures and logs
+      description: For a real computer also its model, processor and graphics. You can drop files here.

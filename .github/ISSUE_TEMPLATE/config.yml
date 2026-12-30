@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem
+    url: https://github.com/SuperDiamondOS/.github/blob/master/SECURITY.md
+    about: Please report vulnerabilities privately, in the Security tab of the repository, not in an issue.
+  - name: Question
+    url: https://github.com/SuperDiamondOS/SDOS/discussions
+    about: Questions about SDOS and its expansions fit best into the discussions of SDOS.
+  - name: Problem without an expansion
+    url: https://github.com/SuperDiamondOS/SDOS/issues
+    about: The kernel, drivers and desktop have their issues in the main repository.
