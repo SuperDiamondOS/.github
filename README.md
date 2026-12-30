@@ -11,6 +11,8 @@ not have its own:
 | `.github/ISSUE_TEMPLATE` | the forms for new issues |
 | `.github/PULL_REQUEST_TEMPLATE.md` | the text for new pull requests |
 
+`profile/README.md` is different: it is the text on the [page of SuperDiamondOS](https://github.com/SuperDiamondOS).
+
 A file in a repository itself wins over the one here. For the issue forms that goes by the whole folder: one own form,
 and none of these is used. A license cannot be shared this way, each repository needs its own `LICENSE`.
 
